@@ -1,0 +1,30 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 60px 20px;
+  font-family: Arial, sans-serif;
+  background: #f4f7fb;
+  color: #263238;
+  line-height: 1.7;
+  text-align: center;
+}
+
+h1 {
+  color: #243b53;
+  font-size: 36px;
+  margin-bottom: 8px;
+}
+
+h2 {
+  color: #287271;
+  margin-top: 35px;
+}
+
+p {
+  max-width: 650px;
+  margin: 12px auto;
+  font-size: 17px;
+}
